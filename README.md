@@ -1,6 +1,6 @@
 ## ALEX DIEZ
 
-#### **Solutions Architect - Technical Support Engineer**
+### **Solutions Architect - Technical Support Engineer**
 
 I'm a Solutions Architect / Technical Support Engineer with over 5 years of experience in the Broadcast / AV tech world. During my time in this industry I have had the chance to work with some of the most talented and interesting broadcast engineers and tech people in world not only in TV and radio stations, but also in tech companies, banks and even defence agencies.
 
